@@ -1,0 +1,29 @@
+{{ define "main" }}
+
+<section class="page-hero">
+  <div class="container">
+    <p class="label">Kontakt</p>
+    <h1>Deine Nachricht ist nicht angekommen.</h1>
+    <p class="page-hero__sub" data-grund="eingabe" hidden>Bitte prüfe Name, E-Mail-Adresse und Nachricht (höchstens 5000 Zeichen) und versuche es nochmals.</p>
+    <p class="page-hero__sub" data-grund="zeit" hidden>Das Formular wurde sehr schnell abgeschickt. Das sieht für unseren Spamschutz nach einem Programm aus. Bitte versuche es nochmals.</p>
+    <p class="page-hero__sub" data-grund="limit" hidden>Von deinem Anschluss kamen in kurzer Zeit mehrere Nachrichten. Bitte versuche es in einer Stunde nochmals.</p>
+    <p class="page-hero__sub" data-grund="versand" hidden>Beim Versand ist ein technischer Fehler aufgetreten. Das liegt nicht an dir.</p>
+    <p class="page-hero__sub">Du kannst mir auch direkt schreiben: <a href="mailto:hallo@meerweb.ch">hallo@meerweb.ch</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="text-align:center; padding: 3rem 0;">
+    <a href="/kontakt/" class="btn btn--primary">Zurück zum Formular</a>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var grund = new URLSearchParams(location.search).get('grund');
+    var el = grund && document.querySelector('[data-grund="' + grund.replace(/[^a-z]/g, '') + '"]');
+    if (el) el.hidden = false;
+  })();
+</script>
+
+{{ end }}

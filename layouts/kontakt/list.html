@@ -20,30 +20,41 @@
       <p class="kontakt-note">Wenn du lieber kurz sprichst, ist ein Telefon-Erstgespräch möglich, Dienstag und Donnerstag von 9 bis 12 Uhr{{ with .Params.telefon }}: {{ . }}{{ else }} — Terminvereinbarung per E-Mail{{ end }}.</p>
     </div>
 
-    <form class="kontakt-form" action="https://api.web3forms.com/submit" method="POST">
-      <input type="hidden" name="access_key" value="3a9bb6a7-6fea-4f35-8a7f-15d6d9602fe4">
-      <input type="hidden" name="to" value="hallo@meerweb.ch">
-      <input type="hidden" name="subject" value="Neue Anfrage via meerweb.ch">
-      <input type="hidden" name="redirect" value="https://meerweb.ch/danke/">
-      <input type="checkbox" name="botcheck" style="display:none">
+    <form class="kontakt-form" id="kontakt-form" action="/kontakt/senden.php" method="POST">
+      <!-- Spamschutz: für Menschen unsichtbares Feld, bleibt leer -->
+      <div class="form-hp" aria-hidden="true">
+        <label for="website">Website (bitte leer lassen)</label>
+        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+      </div>
+      <input type="hidden" name="dauer" id="dauer" value="">
 
       <div class="form-group">
         <label for="name">Name</label>
-        <input type="text" id="name" name="name" required autocomplete="name">
+        <input type="text" id="name" name="name" required maxlength="100" autocomplete="name">
       </div>
 
       <div class="form-group">
         <label for="email">E-Mail</label>
-        <input type="email" id="email" name="email" required autocomplete="email">
+        <input type="email" id="email" name="email" required maxlength="254" autocomplete="email">
       </div>
 
       <div class="form-group">
         <label for="nachricht">Nachricht</label>
-        <textarea id="nachricht" name="nachricht" rows="5" required></textarea>
+        <textarea id="nachricht" name="nachricht" rows="5" required maxlength="5000"></textarea>
       </div>
 
       <button type="submit" class="btn btn--primary">Nachricht senden</button>
+      <noscript><p class="kontakt-note">Das Formular braucht JavaScript. Ohne JavaScript schreib bitte direkt an <a href="mailto:hallo@meerweb.ch">hallo@meerweb.ch</a>.</p></noscript>
     </form>
+    <script>
+      (function () {
+        var start = Date.now();
+        var form = document.getElementById('kontakt-form');
+        form.addEventListener('submit', function () {
+          document.getElementById('dauer').value = String(Math.floor((Date.now() - start) / 1000));
+        });
+      })();
+    </script>
 
   </div>
 </section>

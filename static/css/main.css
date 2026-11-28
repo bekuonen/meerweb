@@ -575,6 +575,14 @@ details[open] .faq__frage::after { content: "−"; }
   flex-direction: column;
   gap: var(--space-sm);
 }
+/* Honeypot-Feld: aus dem Blickfeld, aber nicht display:none (Bots erkennen das) */
+.form-hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
 .form-group {
   display: flex;
   flex-direction: column;

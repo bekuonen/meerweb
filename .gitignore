@@ -16,3 +16,8 @@ Thumbs.db
 # Environment / Secrets
 .env
 .env.local
+
+# Zugangsdaten Kontaktformular (nur Vorlage *.example.php ins Repo)
+/server/*.php
+!/server/*.example.php
+meerweb-mail.php
