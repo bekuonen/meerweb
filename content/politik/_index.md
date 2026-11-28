@@ -14,7 +14,7 @@ probleme:
 loesungen:
   punkte:
     - item: "Bis zu fünf Themen und zehn Positionen, politische Arbeit mit bis zu zehn nachvollziehbaren Belegen."
-    - item: "Barrierearm nach WCAG 2.2 AA, datenarm, ohne externe Tracker — Hosting-Option Schweiz inklusive."
+    - item: "Barrierearm nach WCAG 2.2 AA, datenarm, ohne externe Tracker — Hosting in der Schweiz inklusive."
     - item: "Mitgliedschaften und Interessenbindungen transparent dargestellt."
 faq:
   - frage: "Gibt es einen günstigeren Einstieg?"

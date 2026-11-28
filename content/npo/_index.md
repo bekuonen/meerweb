@@ -20,7 +20,7 @@ faq:
   - frage: "Gilt der Rabatt für uns?"
     antwort: "Soziale und gemeinnützige Projekte erhalten 10 % Rabatt auf den Paketpreis."
   - frage: "Wo werden die Daten gehostet?"
-    antwort: "Hosting-Option Schweiz (Rechenzentrum in der Schweiz) inklusive. Alternativ Standard-Hosting auf Cloudflare Pages möglich."
+    antwort: "Hosting in einem Rechenzentrum in der Schweiz inklusive."
   - frage: "Was, wenn wir später Spenden oder einen Newsletter wollen?"
     antwort: "Erweiterungen wie Spenden, Mitgliedschaft, Newsletter, Veranstaltungen oder Mehrsprachigkeit sind nach Aufwand möglich — die Website ist darauf vorbereitet."
   - frage: "Wie lange dauert das Projekt?"

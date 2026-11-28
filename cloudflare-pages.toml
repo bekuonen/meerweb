@@ -1,17 +1,23 @@
-# Cloudflare Pages Build-Konfiguration
-# Diese Datei ist nur zur Dokumentation — die Einstellungen
-# werden direkt im Cloudflare Dashboard eingegeben.
+# ÜBERHOLT (2026-11-28): meerweb.ch wird nicht mehr über Cloudflare Pages
+# ausgeliefert, sondern bei cyon (Basel) gehostet. Der Build entsteht lokal
+# mit `hugo`, der Inhalt von public/ wird nach public_html/meerweb.ch
+# hochgeladen. Diese Datei bleibt nur zur Nachvollziehbarkeit stehen; das
+# Cloudflare-Pages-Projekt (meerweb.pages.dev) besteht noch, ist aber nicht
+# mehr massgeblich.
+#
+# Frühere Cloudflare-Pages-Build-Konfiguration (nur Dokumentation — die
+# Einstellungen wurden direkt im Cloudflare Dashboard eingegeben):
 #
 # Build-Befehl:     hugo
 # Output-Ordner:    public
 # Root-Verzeichnis: (leer lassen)
 #
 # Umgebungsvariablen (unter "Environment Variables" eintragen):
-#   HUGO_VERSION = 0.157.0
+#   HUGO_VERSION = 0.161.1
 
 [build]
 command = "hugo"
 publish = "public"
 
 [build.environment]
-HUGO_VERSION = "0.120.0"
+HUGO_VERSION = "0.161.1"
